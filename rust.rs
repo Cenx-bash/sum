@@ -45,5 +45,6 @@ impl Store {
         if let Err(e) = write() {
             eprintln!("could not save settings: {e}");
         }
-    }
+  
+  }
 }
